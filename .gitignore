@@ -1,0 +1,9 @@
+# Java compiled files
+bin/
+*.class
+
+# Eclipse files
+.classpath
+.project
+.settings/
+.metadata/
